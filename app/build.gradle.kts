@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "uz.gita.a2048"
+    namespace = "uz.bakhrom.game2048"
     compileSdk = 33
 
     defaultConfig {
-        applicationId = "uz.gita.a2048"
+        applicationId = "uz.bakhrom.game2048"
         minSdk = 24
         targetSdk = 33
         versionCode = 1

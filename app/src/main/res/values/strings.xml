@@ -7,4 +7,11 @@
     <string name="best">Best</string>
     <string name="restart">Restart</string>
     <string name="home">Home</string>
+    <string name="play">Play</string>
+    <string name="tagline">Swipe to join equal tiles and reach 2048.</string>
+    <string name="best_score">Best score</string>
+    <string name="undo">Undo</string>
+    <string name="game_over">Game over</string>
+    <string name="try_again">Try again</string>
+    <string name="made_by">Bahrom Primqulov · GITA Academy</string>
 </resources>
